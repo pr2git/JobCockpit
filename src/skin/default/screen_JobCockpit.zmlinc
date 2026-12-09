@@ -1,6 +1,5 @@
 screen:
   name: "JobCockpit"
-  position: "fill"
   children:
     - include:
         file: "screenpart_ScreenLarge"
